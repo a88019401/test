@@ -1,0 +1,11 @@
+/home/a0977169674/nvmevirt/main.o
+/home/a0977169674/nvmevirt/pci.o
+/home/a0977169674/nvmevirt/admin.o
+/home/a0977169674/nvmevirt/io.o
+/home/a0977169674/nvmevirt/dma.o
+/home/a0977169674/nvmevirt/ssd.o
+/home/a0977169674/nvmevirt/zns_ftl.o
+/home/a0977169674/nvmevirt/zns_read_write.o
+/home/a0977169674/nvmevirt/zns_mgmt_send.o
+/home/a0977169674/nvmevirt/zns_mgmt_recv.o
+/home/a0977169674/nvmevirt/channel_model.o
